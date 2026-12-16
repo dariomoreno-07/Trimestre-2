@@ -1,0 +1,8 @@
+Desde la carpeta del proyecto:
+
+  Windows (cmd):   javac -encoding UTF-8 -cp lib\h2-2.4.240.jar -d out src\gastos\*.java
+  Linux / macOS:   javac -encoding UTF-8 -cp lib/h2-2.4.240.jar -d out src/gastos/*.java
+
+Ejecutar sin jar (Windows): java -cp "out;lib\h2-2.4.240.jar" gastos.Main
+Ejecutar sin jar (Linux):   java -cp "out:lib/h2-2.4.240.jar" gastos.Main
+Crear el jar:               jar cfm gastos.jar manifest.txt -C out gastos
